@@ -1,0 +1,8 @@
+{
+  "name": "Remix 3D Outfit Studio",
+  "description": "Interactive dark futuristic 3D clothing customization and creation studio with real-time PBR materials, custom decals, parametric tailoring, and GLB/GLTF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
